@@ -89,3 +89,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 Apache-2.0 (`LICENSE`). The logic ported from sander110419/Fluvius-home-assistant
 remains under its MIT license, reproduced in full in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also shipped in the Docker image).
+
+Fluvius and its logo are trademarks of Fluvius System Operator CV. This integration is unofficial and is not affiliated with, endorsed or sponsored by Fluvius System Operator CV.

@@ -133,3 +133,5 @@ The sign-in and the reading of the answers are ported from
 [sander110419/Fluvius-home-assistant](https://github.com/sander110419/Fluvius-home-assistant)
 (MIT license). Source code and issues:
 [LM1LC3N7/gladys-fluvius](https://github.com/LM1LC3N7/gladys-fluvius).
+
+Fluvius and its logo are trademarks of Fluvius System Operator CV. This integration is unofficial and is not affiliated with, endorsed or sponsored by Fluvius System Operator CV.

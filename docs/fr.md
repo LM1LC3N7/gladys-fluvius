@@ -141,3 +141,5 @@ La connexion et la lecture des réponses sont reprises de
 [sander110419/Fluvius-home-assistant](https://github.com/sander110419/Fluvius-home-assistant)
 (licence MIT). Code source et signalements :
 [LM1LC3N7/gladys-fluvius](https://github.com/LM1LC3N7/gladys-fluvius).
+
+Fluvius et son logo sont des marques de Fluvius System Operator CV. Cette intégration est non officielle, sans lien avec Fluvius System Operator CV ni approuvée par Fluvius System Operator CV.

@@ -130,6 +130,7 @@
 - **Time zone**: Europe/Brussels for the days and request bounds; the docs
   ask for a Gladys time zone with the same clock (Brussels, Paris,
   Amsterdam) so that daily values land on the right day.
+- 2026-12-08 — Logo: permitted; https://www.fluvius.be/ header logo (/themes/fluvius_ds/logo.svg, copied as is to assets/logo.svg); https://www.fluvius.be/nl/juridische-informatie read: no clause on logos; holder read there: Fluvius System Operator CV.
 
 ## Ideas
 
