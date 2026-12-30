@@ -13,6 +13,7 @@
 // -----------------------------------------------------------------------------
 
 import { UNIT_KWH } from '../constants.js';
+import { dateFormatter } from '../dateFormatter.js';
 
 const MINUTE = 60_000;
 const QUARTER = 15 * MINUTE;
@@ -24,7 +25,7 @@ const round = (value) => Math.round(value * 1e6) / 1e6;
 
 /** The local calendar date (YYYY-MM-DD) of an instant in a time zone. */
 export function localDate(t, timeZone) {
-  return new Intl.DateTimeFormat('en-CA', {
+  return dateFormatter('en-CA', {
     timeZone,
     year: 'numeric',
     month: '2-digit',
@@ -33,7 +34,7 @@ export function localDate(t, timeZone) {
 }
 
 function localParts(t, timeZone) {
-  const parts = new Intl.DateTimeFormat('en-GB', {
+  const parts = dateFormatter('en-GB', {
     timeZone,
     year: 'numeric',
     month: '2-digit',
